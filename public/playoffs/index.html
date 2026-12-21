@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Scrub League Playoffs</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-top">
+          <div class="hero-brand">
+            <span class="eyebrow" id="league-eyebrow">Scrub League</span>
+            <h1 id="page-title">2026 Playoffs</h1>
+          </div>
+          <div class="hero-actions">
+            <div class="status-pill" id="status-pill" role="status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="status-text">Loading playoff state…</span>
+            </div>
+            <a
+              id="sheet-link"
+              class="sheet-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open Google Sheet ↗
+            </a>
+          </div>
+        </div>
+
+        <ol class="stage-stepper" id="stage-stepper" aria-label="Playoff stages">
+          <li class="stage-step" data-stage="play-in">
+            <span class="stage-badge">Round 1 · Week 15</span>
+            <strong>4-Team Play-In &amp; Top-2 BYE</strong>
+            <span class="stage-desc">Seeds 3–6 compete by points; top 2 advance</span>
+          </li>
+          <li class="stage-step" data-stage="finals">
+            <span class="stage-badge">Round 2 · Weeks 16–17</span>
+            <strong>4-Team Cumulative Final</strong>
+            <span class="stage-desc">2-week total points crowns the Playoff Champion</span>
+          </li>
+        </ol>
+
+        <div class="hero-meta">
+          <span id="updated-at"></span>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <span id="week-indicator"></span>
+        </div>
+      </header>
+
+      <main class="main-content" id="app-root">
+        <!-- Round 1: Play-In + BYE -->
+        <section class="panel" aria-labelledby="round1-heading">
+          <div class="section-header">
+            <div>
+              <h2 id="round1-heading">Round 1 — Week 15 Play-In</h2>
+              <p class="section-sub" id="round1-sub">
+                Top 2 scores advance to the 4-Team Final. Bottom 2 drop to the Toilet Bowl.
+              </p>
+            </div>
+            <span class="pill-tag" id="playin-badge">Week 15</span>
+          </div>
+
+          <div class="round1-grid">
+            <div class="playin-column">
+              <div class="playin-list" id="playin-list"></div>
+            </div>
+
+            <aside class="bye-column" aria-labelledby="bye-heading">
+              <h3 id="bye-heading" class="sub-heading">First-Round BYE</h3>
+              <p class="sub-note">Top 2 teams by Victory Points skip Week 15.</p>
+              <div class="bye-list" id="bye-list"></div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- Round 2: 4-Team Cumulative Final -->
+        <section class="panel" aria-labelledby="finals-heading">
+          <div class="section-header">
+            <div>
+              <h2 id="finals-heading">Round 2 — 4-Team Championship Final</h2>
+              <p class="section-sub" id="finals-sub">
+                Cumulative points across Weeks 16 &amp; 17.
+              </p>
+            </div>
+            <span class="pill-tag" id="finals-badge">Weeks 16–17</span>
+          </div>
+
+          <div
+            tabindex="0"
+            role="region"
+            aria-labelledby="finals-table-caption"
+            class="table-wrapper"
+          >
+            <table class="data-table finals-table" id="finals-table">
+              <caption id="finals-table-caption" class="sr-only">
+                4-Team Championship Final Standings
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Pos</th>
+                  <th scope="col">Owner</th>
+                  <th scope="col">Entry</th>
+                  <th scope="col" class="num">Week 16</th>
+                  <th scope="col" class="num">Week 17</th>
+                  <th scope="col" class="num">Total</th>
+                </tr>
+              </thead>
+              <tbody id="finals-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Toilet Bowl -->
+        <section class="panel" aria-labelledby="toilet-heading">
+          <div class="section-header">
+            <div>
+              <h2 id="toilet-heading">Toilet Bowl</h2>
+              <p class="section-sub">
+                Cumulative score across Weeks 15–17. Eliminated Play-In teams join in Week 16 with the lowest Week 15 Toilet Bowl score.
+              </p>
+            </div>
+            <span class="pill-tag">Weeks 15–17</span>
+          </div>
+
+          <div
+            tabindex="0"
+            role="region"
+            aria-labelledby="toilet-table-caption"
+            class="table-wrapper"
+          >
+            <table class="data-table toilet-table" id="toilet-table">
+              <caption id="toilet-table-caption" class="sr-only">
+                Toilet Bowl Cumulative Standings
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Pos</th>
+                  <th scope="col">Owner</th>
+                  <th scope="col">Path</th>
+                  <th scope="col" class="num">Week 15</th>
+                  <th scope="col" class="num">Week 16</th>
+                  <th scope="col" class="num">Week 17</th>
+                  <th scope="col" class="num">Total</th>
+                </tr>
+              </thead>
+              <tbody id="toilet-tbody"></tbody>
+            </table>
+          </div>
+
+          <div class="prizes-strip" id="prizes-strip" aria-label="Toilet Bowl Prizes"></div>
+        </section>
+
+        <!-- Format Reference -->
+        <section class="panel panel-muted" aria-labelledby="rules-heading">
+          <h2 id="rules-heading">Playoff Format</h2>
+          <dl class="rules-grid" id="rules-grid"></dl>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          Data synced from Sleeper API via <code>node playoffs/refresh.js</code>.
+          Refresh weekly to update both <code>playoffs/data/playoffs.json</code> and the Google Sheet.
+        </p>
+      </footer>
+    </div>
+
+    <script src="./data/playoffs-data.js"></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
