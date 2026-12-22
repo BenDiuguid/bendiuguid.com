@@ -5,14 +5,14 @@
     "spreadsheetId": "1rVBhsqr6NoqBtEP37TdoBmJfaEGCbbtJUM5CzFStGKw",
     "sheetTabName": "2026 Playoffs + Toilet Bowl",
     "sheetUrl": "https://docs.google.com/spreadsheets/d/1rVBhsqr6NoqBtEP37TdoBmJfaEGCbbtJUM5CzFStGKw",
-    "currentNflWeek": 15,
-    "lastScoredLeg": 14,
-    "stage": "play-in",
-    "playInFinalized": false,
+    "currentNflWeek": 16,
+    "lastScoredLeg": 15,
+    "stage": "finals",
+    "playInFinalized": true,
     "finalsWeek16Finalized": false,
     "finalsFinalized": false,
-    "statusNote": "Week 15 Play-In in progress (not finalized — MNF remaining)",
-    "updatedAt": "2026-12-21T19:36:10.872Z"
+    "statusNote": "Week 16 Championship Final (Part 1) in progress",
+    "updatedAt": "2026-12-22T16:57:30.338Z"
   },
   "format": {
     "playoffSpots": 6,
@@ -58,7 +58,7 @@
       "pointsFor": 1902.36,
       "weeklyScores": {
         "15": 127.92,
-        "16": null,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -127,7 +127,71 @@
             "points": 32.54
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "8183",
+            "name": "Brock Purdy",
+            "position": "QB",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "12490",
+            "name": "Bhayshul Tuten",
+            "position": "RB",
+            "team": "JAX",
+            "points": 0
+          },
+          {
+            "playerId": "7588",
+            "name": "Javonte Williams",
+            "position": "RB",
+            "team": "DAL",
+            "points": 0
+          },
+          {
+            "playerId": "8112",
+            "name": "Drake London",
+            "position": "WR",
+            "team": "ATL",
+            "points": 0
+          },
+          {
+            "playerId": "7564",
+            "name": "Ja'Marr Chase",
+            "position": "WR",
+            "team": "CIN",
+            "points": 0
+          },
+          {
+            "playerId": "6786",
+            "name": "CeeDee Lamb",
+            "position": "WR",
+            "team": "DAL",
+            "points": 0
+          },
+          {
+            "playerId": "7547",
+            "name": "Amon-Ra St. Brown",
+            "position": "WR",
+            "team": "DET",
+            "points": 0
+          },
+          {
+            "playerId": "11604",
+            "name": "Brock Bowers",
+            "position": "TE",
+            "team": "LV",
+            "points": 0
+          },
+          {
+            "playerId": "4984",
+            "name": "Josh Allen",
+            "position": "QB",
+            "team": "BUF",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 1,
@@ -153,7 +217,7 @@
       "pointsFor": 1894.72,
       "weeklyScores": {
         "15": 161.84,
-        "16": null,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -222,7 +286,71 @@
             "points": 30.5
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "3294",
+            "name": "Dak Prescott",
+            "position": "QB",
+            "team": "DAL",
+            "points": 0
+          },
+          {
+            "playerId": "8138",
+            "name": "James Cook",
+            "position": "RB",
+            "team": "BUF",
+            "points": 0
+          },
+          {
+            "playerId": "9509",
+            "name": "Bijan Robinson",
+            "position": "RB",
+            "team": "ATL",
+            "points": 0
+          },
+          {
+            "playerId": "9488",
+            "name": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "team": "SEA",
+            "points": 0
+          },
+          {
+            "playerId": "4983",
+            "name": "DJ Moore",
+            "position": "WR",
+            "team": "BUF",
+            "points": 0
+          },
+          {
+            "playerId": "11632",
+            "name": "Malik Nabers",
+            "position": "WR",
+            "team": "NYG",
+            "points": 0
+          },
+          {
+            "playerId": "5967",
+            "name": "Tony Pollard",
+            "position": "RB",
+            "team": "TEN",
+            "points": 0
+          },
+          {
+            "playerId": "10859",
+            "name": "Sam LaPorta",
+            "position": "TE",
+            "team": "DET",
+            "points": 0
+          },
+          {
+            "playerId": "9228",
+            "name": "Bryce Young",
+            "position": "QB",
+            "team": "CAR",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 2,
@@ -250,7 +378,7 @@
       "pointsFor": 1569.14,
       "weeklyScores": {
         "15": 123.84,
-        "16": null,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -319,7 +447,71 @@
             "points": 12.34
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "9758",
+            "name": "C.J. Stroud",
+            "position": "QB",
+            "team": "HOU",
+            "points": 0
+          },
+          {
+            "playerId": "4034",
+            "name": "Christian McCaffrey",
+            "position": "RB",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "11586",
+            "name": "Blake Corum",
+            "position": "RB",
+            "team": "LAR",
+            "points": 0
+          },
+          {
+            "playerId": "7569",
+            "name": "Nico Collins",
+            "position": "WR",
+            "team": "HOU",
+            "points": 0
+          },
+          {
+            "playerId": "12519",
+            "name": "Luther Burden",
+            "position": "WR",
+            "team": "CHI",
+            "points": 0
+          },
+          {
+            "playerId": "8167",
+            "name": "Christian Watson",
+            "position": "WR",
+            "team": "GB",
+            "points": 0
+          },
+          {
+            "playerId": "9997",
+            "name": "Zay Flowers",
+            "position": "WR",
+            "team": "BAL",
+            "points": 0
+          },
+          {
+            "playerId": "13414",
+            "name": "Kaelon Black",
+            "position": "RB",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "1373",
+            "name": "Geno Smith",
+            "position": "QB",
+            "team": "NYJ",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 4,
@@ -327,7 +519,7 @@
       "qualification": "Div 3 Champ",
       "hasBye": false,
       "playInRank": 1,
-      "playInStatus": "advancing"
+      "playInStatus": "advanced"
     },
     {
       "rosterId": 9,
@@ -345,7 +537,7 @@
       "pointsFor": 1834.5,
       "weeklyScores": {
         "15": 113.38,
-        "16": null,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -414,7 +606,71 @@
             "points": 15.4
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "6770",
+            "name": "Joe Burrow",
+            "position": "QB",
+            "team": "CIN",
+            "points": 0
+          },
+          {
+            "playerId": "9221",
+            "name": "Jahmyr Gibbs",
+            "position": "RB",
+            "team": "DET",
+            "points": 0
+          },
+          {
+            "playerId": "7611",
+            "name": "Rhamondre Stevenson",
+            "position": "RB",
+            "team": "NE",
+            "points": 0
+          },
+          {
+            "playerId": "6801",
+            "name": "Tee Higgins",
+            "position": "WR",
+            "team": "CIN",
+            "points": 0
+          },
+          {
+            "playerId": "6794",
+            "name": "Justin Jefferson",
+            "position": "WR",
+            "team": "MIN",
+            "points": 0
+          },
+          {
+            "playerId": "0",
+            "name": "Empty Slot",
+            "position": "-",
+            "team": "-",
+            "points": 0
+          },
+          {
+            "playerId": "8148",
+            "name": "Jameson Williams",
+            "position": "WR",
+            "team": "DET",
+            "points": 0
+          },
+          {
+            "playerId": "8131",
+            "name": "Isaiah Likely",
+            "position": "TE",
+            "team": "NYG",
+            "points": 0
+          },
+          {
+            "playerId": "9229",
+            "name": "Anthony Richardson",
+            "position": "QB",
+            "team": "IND",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 3,
@@ -422,14 +678,14 @@
       "qualification": "Wild Card",
       "hasBye": false,
       "playInRank": 2,
-      "playInStatus": "advancing"
+      "playInStatus": "advanced"
     },
     {
       "rosterId": 5,
       "userId": "866057748427730944",
       "username": "Turnerup29",
       "ownerName": "Alan Turner",
-      "teamName": "Gandalf the White",
+      "teamName": "Gandalf the Grey",
       "avatar": "https://sleepercdn.com/avatars/thumbs/cc8f96bd007c5966992455a16e73a474",
       "division": 3,
       "divisionName": "Division 3",
@@ -439,8 +695,8 @@
       "h2hLosses": 8,
       "pointsFor": 1573.84,
       "weeklyScores": {
-        "15": 83.36,
-        "16": null,
+        "15": 107.66,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -457,7 +713,7 @@
             "name": "Kenneth Walker",
             "position": "RB",
             "team": "KC",
-            "points": 0
+            "points": 24.3
           },
           {
             "playerId": "8150",
@@ -509,7 +765,71 @@
             "points": 3.52
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "11560",
+            "name": "Caleb Williams",
+            "position": "QB",
+            "team": "CHI",
+            "points": 0
+          },
+          {
+            "playerId": "8151",
+            "name": "Kenneth Walker",
+            "position": "RB",
+            "team": "KC",
+            "points": 0
+          },
+          {
+            "playerId": "8150",
+            "name": "Kyren Williams",
+            "position": "RB",
+            "team": "LAR",
+            "points": 0
+          },
+          {
+            "playerId": "5947",
+            "name": "Jakobi Meyers",
+            "position": "WR",
+            "team": "JAX",
+            "points": 0
+          },
+          {
+            "playerId": "13296",
+            "name": "Caleb Douglas",
+            "position": "WR",
+            "team": "MIA",
+            "points": 0
+          },
+          {
+            "playerId": "2449",
+            "name": "Stefon Diggs",
+            "position": "WR",
+            "team": "WAS",
+            "points": 0
+          },
+          {
+            "playerId": "5844",
+            "name": "T.J. Hockenson",
+            "position": "TE",
+            "team": "MIN",
+            "points": 0
+          },
+          {
+            "playerId": "9753",
+            "name": "Zach Charbonnet",
+            "position": "RB",
+            "team": "SEA",
+            "points": 0
+          },
+          {
+            "playerId": "12524",
+            "name": "Shedeur Sanders",
+            "position": "QB",
+            "team": "CLE",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 6,
@@ -517,7 +837,7 @@
       "qualification": "Wild Card",
       "hasBye": false,
       "playInRank": 3,
-      "playInStatus": "trailing"
+      "playInStatus": "eliminated"
     },
     {
       "rosterId": 11,
@@ -534,8 +854,8 @@
       "h2hLosses": 8,
       "pointsFor": 1594.2,
       "weeklyScores": {
-        "15": 71.48,
-        "16": null,
+        "15": 77.94,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -601,10 +921,74 @@
             "name": "Patrick Mahomes",
             "position": "QB",
             "team": "KC",
+            "points": 6.46
+          }
+        ],
+        "16": [
+          {
+            "playerId": "4892",
+            "name": "Baker Mayfield",
+            "position": "QB",
+            "team": "TB",
+            "points": 0
+          },
+          {
+            "playerId": "6813",
+            "name": "Jonathan Taylor",
+            "position": "RB",
+            "team": "IND",
+            "points": 0
+          },
+          {
+            "playerId": "8132",
+            "name": "Tyler Allgeier",
+            "position": "RB",
+            "team": "ARI",
+            "points": 0
+          },
+          {
+            "playerId": "7526",
+            "name": "Jaylen Waddle",
+            "position": "WR",
+            "team": "DEN",
+            "points": 0
+          },
+          {
+            "playerId": "5872",
+            "name": "Deebo Samuel",
+            "position": "WR",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "12514",
+            "name": "Emeka Egbuka",
+            "position": "WR",
+            "team": "TB",
+            "points": 0
+          },
+          {
+            "playerId": "9506",
+            "name": "Sean Tucker",
+            "position": "RB",
+            "team": "TB",
+            "points": 0
+          },
+          {
+            "playerId": "4217",
+            "name": "George Kittle",
+            "position": "TE",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "4046",
+            "name": "Patrick Mahomes",
+            "position": "QB",
+            "team": "KC",
             "points": 0
           }
         ],
-        "16": [],
         "17": []
       },
       "seed": 5,
@@ -612,7 +996,7 @@
       "qualification": "Wild Card",
       "hasBye": false,
       "playInRank": 4,
-      "playInStatus": "trailing"
+      "playInStatus": "eliminated"
     }
   ],
   "finalContenders": [
@@ -632,7 +1016,7 @@
       "pointsFor": 1902.36,
       "weeklyScores": {
         "15": 127.92,
-        "16": null,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -701,7 +1085,71 @@
             "points": 32.54
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "8183",
+            "name": "Brock Purdy",
+            "position": "QB",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "12490",
+            "name": "Bhayshul Tuten",
+            "position": "RB",
+            "team": "JAX",
+            "points": 0
+          },
+          {
+            "playerId": "7588",
+            "name": "Javonte Williams",
+            "position": "RB",
+            "team": "DAL",
+            "points": 0
+          },
+          {
+            "playerId": "8112",
+            "name": "Drake London",
+            "position": "WR",
+            "team": "ATL",
+            "points": 0
+          },
+          {
+            "playerId": "7564",
+            "name": "Ja'Marr Chase",
+            "position": "WR",
+            "team": "CIN",
+            "points": 0
+          },
+          {
+            "playerId": "6786",
+            "name": "CeeDee Lamb",
+            "position": "WR",
+            "team": "DAL",
+            "points": 0
+          },
+          {
+            "playerId": "7547",
+            "name": "Amon-Ra St. Brown",
+            "position": "WR",
+            "team": "DET",
+            "points": 0
+          },
+          {
+            "playerId": "11604",
+            "name": "Brock Bowers",
+            "position": "TE",
+            "team": "LV",
+            "points": 0
+          },
+          {
+            "playerId": "4984",
+            "name": "Josh Allen",
+            "position": "QB",
+            "team": "BUF",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 1,
@@ -711,7 +1159,7 @@
       "playInRank": null,
       "playInStatus": "bye",
       "finalEntry": "BYE",
-      "week16Score": null,
+      "week16Score": 0,
       "week17Score": null,
       "championshipTotal": 0
     },
@@ -731,7 +1179,7 @@
       "pointsFor": 1894.72,
       "weeklyScores": {
         "15": 161.84,
-        "16": null,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -800,7 +1248,71 @@
             "points": 30.5
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "3294",
+            "name": "Dak Prescott",
+            "position": "QB",
+            "team": "DAL",
+            "points": 0
+          },
+          {
+            "playerId": "8138",
+            "name": "James Cook",
+            "position": "RB",
+            "team": "BUF",
+            "points": 0
+          },
+          {
+            "playerId": "9509",
+            "name": "Bijan Robinson",
+            "position": "RB",
+            "team": "ATL",
+            "points": 0
+          },
+          {
+            "playerId": "9488",
+            "name": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "team": "SEA",
+            "points": 0
+          },
+          {
+            "playerId": "4983",
+            "name": "DJ Moore",
+            "position": "WR",
+            "team": "BUF",
+            "points": 0
+          },
+          {
+            "playerId": "11632",
+            "name": "Malik Nabers",
+            "position": "WR",
+            "team": "NYG",
+            "points": 0
+          },
+          {
+            "playerId": "5967",
+            "name": "Tony Pollard",
+            "position": "RB",
+            "team": "TEN",
+            "points": 0
+          },
+          {
+            "playerId": "10859",
+            "name": "Sam LaPorta",
+            "position": "TE",
+            "team": "DET",
+            "points": 0
+          },
+          {
+            "playerId": "9228",
+            "name": "Bryce Young",
+            "position": "QB",
+            "team": "CAR",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 2,
@@ -810,107 +1322,7 @@
       "playInRank": null,
       "playInStatus": "bye",
       "finalEntry": "BYE",
-      "week16Score": null,
-      "week17Score": null,
-      "championshipTotal": 0
-    },
-    {
-      "rosterId": 2,
-      "userId": "565252447039270912",
-      "username": "SneakySlytherin",
-      "ownerName": "Blaine",
-      "teamName": "Duval Daddy",
-      "avatar": "https://sleepercdn.com/avatars/thumbs/1dfe99b6f2723e78a805b985126437c8",
-      "division": 3,
-      "divisionName": "Division 3",
-      "vp": 28,
-      "trueWins": 74,
-      "h2hWins": 8,
-      "h2hLosses": 6,
-      "pointsFor": 1569.14,
-      "weeklyScores": {
-        "15": 123.84,
-        "16": null,
-        "17": null
-      },
-      "weeklyStarters": {
-        "15": [
-          {
-            "playerId": "9758",
-            "name": "C.J. Stroud",
-            "position": "QB",
-            "team": "HOU",
-            "points": 8.9
-          },
-          {
-            "playerId": "4034",
-            "name": "Christian McCaffrey",
-            "position": "RB",
-            "team": "SF",
-            "points": 24.7
-          },
-          {
-            "playerId": "11586",
-            "name": "Blake Corum",
-            "position": "RB",
-            "team": "LAR",
-            "points": 22.4
-          },
-          {
-            "playerId": "7569",
-            "name": "Nico Collins",
-            "position": "WR",
-            "team": "HOU",
-            "points": 6.2
-          },
-          {
-            "playerId": "12519",
-            "name": "Luther Burden",
-            "position": "WR",
-            "team": "CHI",
-            "points": 18.2
-          },
-          {
-            "playerId": "8167",
-            "name": "Christian Watson",
-            "position": "WR",
-            "team": "GB",
-            "points": 14.6
-          },
-          {
-            "playerId": "9997",
-            "name": "Zay Flowers",
-            "position": "WR",
-            "team": "BAL",
-            "points": 7.4
-          },
-          {
-            "playerId": "13414",
-            "name": "Kaelon Black",
-            "position": "RB",
-            "team": "SF",
-            "points": 9.1
-          },
-          {
-            "playerId": "1373",
-            "name": "Geno Smith",
-            "position": "QB",
-            "team": "NYJ",
-            "points": 12.34
-          }
-        ],
-        "16": [],
-        "17": []
-      },
-      "seed": 4,
-      "isDivisionWinner": true,
-      "qualification": "Div 3 Champ",
-      "hasBye": false,
-      "playInRank": 1,
-      "playInStatus": "advancing",
-      "finalEntry": "Projected Play-In",
-      "isProjected": true,
-      "week16Score": null,
+      "week16Score": 0,
       "week17Score": null,
       "championshipTotal": 0
     },
@@ -930,7 +1342,7 @@
       "pointsFor": 1834.5,
       "weeklyScores": {
         "15": 113.38,
-        "16": null,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -999,7 +1411,71 @@
             "points": 15.4
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "6770",
+            "name": "Joe Burrow",
+            "position": "QB",
+            "team": "CIN",
+            "points": 0
+          },
+          {
+            "playerId": "9221",
+            "name": "Jahmyr Gibbs",
+            "position": "RB",
+            "team": "DET",
+            "points": 0
+          },
+          {
+            "playerId": "7611",
+            "name": "Rhamondre Stevenson",
+            "position": "RB",
+            "team": "NE",
+            "points": 0
+          },
+          {
+            "playerId": "6801",
+            "name": "Tee Higgins",
+            "position": "WR",
+            "team": "CIN",
+            "points": 0
+          },
+          {
+            "playerId": "6794",
+            "name": "Justin Jefferson",
+            "position": "WR",
+            "team": "MIN",
+            "points": 0
+          },
+          {
+            "playerId": "0",
+            "name": "Empty Slot",
+            "position": "-",
+            "team": "-",
+            "points": 0
+          },
+          {
+            "playerId": "8148",
+            "name": "Jameson Williams",
+            "position": "WR",
+            "team": "DET",
+            "points": 0
+          },
+          {
+            "playerId": "8131",
+            "name": "Isaiah Likely",
+            "position": "TE",
+            "team": "NYG",
+            "points": 0
+          },
+          {
+            "playerId": "9229",
+            "name": "Anthony Richardson",
+            "position": "QB",
+            "team": "IND",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 3,
@@ -1007,10 +1483,174 @@
       "qualification": "Wild Card",
       "hasBye": false,
       "playInRank": 2,
-      "playInStatus": "advancing",
-      "finalEntry": "Projected Play-In",
-      "isProjected": true,
-      "week16Score": null,
+      "playInStatus": "advanced",
+      "finalEntry": "Play-In Winner",
+      "isProjected": false,
+      "week16Score": 0,
+      "week17Score": null,
+      "championshipTotal": 0
+    },
+    {
+      "rosterId": 2,
+      "userId": "565252447039270912",
+      "username": "SneakySlytherin",
+      "ownerName": "Blaine",
+      "teamName": "Duval Daddy",
+      "avatar": "https://sleepercdn.com/avatars/thumbs/1dfe99b6f2723e78a805b985126437c8",
+      "division": 3,
+      "divisionName": "Division 3",
+      "vp": 28,
+      "trueWins": 74,
+      "h2hWins": 8,
+      "h2hLosses": 6,
+      "pointsFor": 1569.14,
+      "weeklyScores": {
+        "15": 123.84,
+        "16": 0,
+        "17": null
+      },
+      "weeklyStarters": {
+        "15": [
+          {
+            "playerId": "9758",
+            "name": "C.J. Stroud",
+            "position": "QB",
+            "team": "HOU",
+            "points": 8.9
+          },
+          {
+            "playerId": "4034",
+            "name": "Christian McCaffrey",
+            "position": "RB",
+            "team": "SF",
+            "points": 24.7
+          },
+          {
+            "playerId": "11586",
+            "name": "Blake Corum",
+            "position": "RB",
+            "team": "LAR",
+            "points": 22.4
+          },
+          {
+            "playerId": "7569",
+            "name": "Nico Collins",
+            "position": "WR",
+            "team": "HOU",
+            "points": 6.2
+          },
+          {
+            "playerId": "12519",
+            "name": "Luther Burden",
+            "position": "WR",
+            "team": "CHI",
+            "points": 18.2
+          },
+          {
+            "playerId": "8167",
+            "name": "Christian Watson",
+            "position": "WR",
+            "team": "GB",
+            "points": 14.6
+          },
+          {
+            "playerId": "9997",
+            "name": "Zay Flowers",
+            "position": "WR",
+            "team": "BAL",
+            "points": 7.4
+          },
+          {
+            "playerId": "13414",
+            "name": "Kaelon Black",
+            "position": "RB",
+            "team": "SF",
+            "points": 9.1
+          },
+          {
+            "playerId": "1373",
+            "name": "Geno Smith",
+            "position": "QB",
+            "team": "NYJ",
+            "points": 12.34
+          }
+        ],
+        "16": [
+          {
+            "playerId": "9758",
+            "name": "C.J. Stroud",
+            "position": "QB",
+            "team": "HOU",
+            "points": 0
+          },
+          {
+            "playerId": "4034",
+            "name": "Christian McCaffrey",
+            "position": "RB",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "11586",
+            "name": "Blake Corum",
+            "position": "RB",
+            "team": "LAR",
+            "points": 0
+          },
+          {
+            "playerId": "7569",
+            "name": "Nico Collins",
+            "position": "WR",
+            "team": "HOU",
+            "points": 0
+          },
+          {
+            "playerId": "12519",
+            "name": "Luther Burden",
+            "position": "WR",
+            "team": "CHI",
+            "points": 0
+          },
+          {
+            "playerId": "8167",
+            "name": "Christian Watson",
+            "position": "WR",
+            "team": "GB",
+            "points": 0
+          },
+          {
+            "playerId": "9997",
+            "name": "Zay Flowers",
+            "position": "WR",
+            "team": "BAL",
+            "points": 0
+          },
+          {
+            "playerId": "13414",
+            "name": "Kaelon Black",
+            "position": "RB",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "1373",
+            "name": "Geno Smith",
+            "position": "QB",
+            "team": "NYJ",
+            "points": 0
+          }
+        ],
+        "17": []
+      },
+      "seed": 4,
+      "isDivisionWinner": true,
+      "qualification": "Div 3 Champ",
+      "hasBye": false,
+      "playInRank": 1,
+      "playInStatus": "advanced",
+      "finalEntry": "Play-In Winner",
+      "isProjected": false,
+      "week16Score": 0,
       "week17Score": null,
       "championshipTotal": 0
     }
@@ -1032,7 +1672,7 @@
       "pointsFor": 1445.58,
       "weeklyScores": {
         "15": 137.46,
-        "16": null,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -1101,7 +1741,71 @@
             "points": 13.78
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "1166",
+            "name": "Kirk Cousins",
+            "position": "QB",
+            "team": "LV",
+            "points": 0
+          },
+          {
+            "playerId": "5850",
+            "name": "Josh Jacobs",
+            "position": "RB",
+            "team": "GB",
+            "points": 0
+          },
+          {
+            "playerId": "12481",
+            "name": "Cam Skattebo",
+            "position": "RB",
+            "team": "NYG",
+            "points": 0
+          },
+          {
+            "playerId": "12492",
+            "name": "Pat Bryant",
+            "position": "WR",
+            "team": "DEN",
+            "points": 0
+          },
+          {
+            "playerId": "8137",
+            "name": "George Pickens",
+            "position": "WR",
+            "team": "DAL",
+            "points": 0
+          },
+          {
+            "playerId": "5846",
+            "name": "DK Metcalf",
+            "position": "WR",
+            "team": "PIT",
+            "points": 0
+          },
+          {
+            "playerId": "8130",
+            "name": "Trey McBride",
+            "position": "TE",
+            "team": "ARI",
+            "points": 0
+          },
+          {
+            "playerId": "7694",
+            "name": "Tommy Tremble",
+            "position": "TE",
+            "team": "CAR",
+            "points": 0
+          },
+          {
+            "playerId": "11566",
+            "name": "Jayden Daniels",
+            "position": "QB",
+            "team": "WAS",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 7,
@@ -1110,7 +1814,7 @@
       "hasBye": false,
       "droppedFromPlayIn": false,
       "tbWeek15": 137.46,
-      "tbWeek16": null,
+      "tbWeek16": 0,
       "tbWeek17": null,
       "tbTotal": 137.46
     },
@@ -1130,7 +1834,7 @@
       "pointsFor": 1561.3,
       "weeklyScores": {
         "15": 134.06,
-        "16": null,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -1199,7 +1903,71 @@
             "points": 17.76
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "6804",
+            "name": "Jordan Love",
+            "position": "QB",
+            "team": "GB",
+            "points": 0
+          },
+          {
+            "playerId": "8408",
+            "name": "Jordan Mason",
+            "position": "RB",
+            "team": "MIN",
+            "points": 0
+          },
+          {
+            "playerId": "3198",
+            "name": "Derrick Henry",
+            "position": "RB",
+            "team": "BAL",
+            "points": 0
+          },
+          {
+            "playerId": "13298",
+            "name": "KC Concepcion",
+            "position": "WR",
+            "team": "CLE",
+            "points": 0
+          },
+          {
+            "playerId": "8144",
+            "name": "Chris Olave",
+            "position": "WR",
+            "team": "NO",
+            "points": 0
+          },
+          {
+            "playerId": "12526",
+            "name": "Tetairoa McMillan",
+            "position": "WR",
+            "team": "CAR",
+            "points": 0
+          },
+          {
+            "playerId": "12518",
+            "name": "Tyler Warren",
+            "position": "TE",
+            "team": "IND",
+            "points": 0
+          },
+          {
+            "playerId": "12469",
+            "name": "Dylan Sampson",
+            "position": "RB",
+            "team": "CLE",
+            "points": 0
+          },
+          {
+            "playerId": "12522",
+            "name": "Cam Ward",
+            "position": "QB",
+            "team": "TEN",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 9,
@@ -1208,7 +1976,7 @@
       "hasBye": false,
       "droppedFromPlayIn": false,
       "tbWeek15": 134.06,
-      "tbWeek16": null,
+      "tbWeek16": 0,
       "tbWeek17": null,
       "tbTotal": 134.06
     },
@@ -1228,7 +1996,7 @@
       "pointsFor": 1474.5,
       "weeklyScores": {
         "15": 127.96,
-        "16": null,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -1297,7 +2065,71 @@
             "points": 15
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "13269",
+            "name": "Fernando Mendoza",
+            "position": "QB",
+            "team": "LV",
+            "points": 0
+          },
+          {
+            "playerId": "7594",
+            "name": "Chuba Hubbard",
+            "position": "RB",
+            "team": "CAR",
+            "points": 0
+          },
+          {
+            "playerId": "8228",
+            "name": "Jaylen Warren",
+            "position": "RB",
+            "team": "PIT",
+            "points": 0
+          },
+          {
+            "playerId": "11620",
+            "name": "Rome Odunze",
+            "position": "WR",
+            "team": "CHI",
+            "points": 0
+          },
+          {
+            "playerId": "13670",
+            "name": "Harrison Wallace",
+            "position": "WR",
+            "team": "ARI",
+            "points": 0
+          },
+          {
+            "playerId": "2133",
+            "name": "Davante Adams",
+            "position": "WR",
+            "team": "LAR",
+            "points": 0
+          },
+          {
+            "playerId": "2216",
+            "name": "Mike Evans",
+            "position": "WR",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "11834",
+            "name": "Devaughn Vele",
+            "position": "WR",
+            "team": "NO",
+            "points": 0
+          },
+          {
+            "playerId": "11565",
+            "name": "J.J. McCarthy",
+            "position": "QB",
+            "team": "MIN",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 10,
@@ -1306,7 +2138,7 @@
       "hasBye": false,
       "droppedFromPlayIn": false,
       "tbWeek15": 127.96,
-      "tbWeek16": null,
+      "tbWeek16": 0,
       "tbWeek17": null,
       "tbTotal": 127.96
     },
@@ -1326,7 +2158,7 @@
       "pointsFor": 1301.92,
       "weeklyScores": {
         "15": 105.58,
-        "16": null,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -1395,7 +2227,71 @@
             "points": 4.34
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "11563",
+            "name": "Bo Nix",
+            "position": "QB",
+            "team": "DEN",
+            "points": 0
+          },
+          {
+            "playerId": "8155",
+            "name": "Breece Hall",
+            "position": "RB",
+            "team": "NYJ",
+            "points": 0
+          },
+          {
+            "playerId": "12527",
+            "name": "Ashton Jeanty",
+            "position": "RB",
+            "team": "LV",
+            "points": 0
+          },
+          {
+            "playerId": "13274",
+            "name": "Germie Bernard",
+            "position": "WR",
+            "team": "PIT",
+            "points": 0
+          },
+          {
+            "playerId": "13281",
+            "name": "Jordyn Tyson",
+            "position": "WR",
+            "team": "NO",
+            "points": 0
+          },
+          {
+            "playerId": "7525",
+            "name": "DeVonta Smith",
+            "position": "WR",
+            "team": "PHI",
+            "points": 0
+          },
+          {
+            "playerId": "12507",
+            "name": "Omarion Hampton",
+            "position": "RB",
+            "team": "LAC",
+            "points": 0
+          },
+          {
+            "playerId": "12506",
+            "name": "Harold Fannin",
+            "position": "TE",
+            "team": "CLE",
+            "points": 0
+          },
+          {
+            "playerId": "3257",
+            "name": "Jacoby Brissett",
+            "position": "QB",
+            "team": "ARI",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 12,
@@ -1404,7 +2300,7 @@
       "hasBye": false,
       "droppedFromPlayIn": false,
       "tbWeek15": 105.58,
-      "tbWeek16": null,
+      "tbWeek16": 0,
       "tbWeek17": null,
       "tbTotal": 105.58
     },
@@ -1423,8 +2319,8 @@
       "h2hLosses": 7,
       "pointsFor": 1395.26,
       "weeklyScores": {
-        "15": 92.36,
-        "16": null,
+        "15": 103.56,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -1483,7 +2379,7 @@
             "name": "Travis Kelce",
             "position": "TE",
             "team": "KC",
-            "points": 0
+            "points": 11.2
           },
           {
             "playerId": "4199",
@@ -1493,7 +2389,71 @@
             "points": 7.3
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "4972",
+            "name": "Mason Rudolph",
+            "position": "QB",
+            "team": "PIT",
+            "points": 0
+          },
+          {
+            "playerId": "6790",
+            "name": "D'Andre Swift",
+            "position": "RB",
+            "team": "CHI",
+            "points": 0
+          },
+          {
+            "playerId": "4866",
+            "name": "Saquon Barkley",
+            "position": "RB",
+            "team": "PHI",
+            "points": 0
+          },
+          {
+            "playerId": "8134",
+            "name": "Khalil Shakir",
+            "position": "WR",
+            "team": "BUF",
+            "points": 0
+          },
+          {
+            "playerId": "13346",
+            "name": "Denzel Boston",
+            "position": "WR",
+            "team": "CLE",
+            "points": 0
+          },
+          {
+            "playerId": "12501",
+            "name": "Matthew Golden",
+            "position": "WR",
+            "team": "GB",
+            "points": 0
+          },
+          {
+            "playerId": "7553",
+            "name": "Kyle Pitts",
+            "position": "TE",
+            "team": "ATL",
+            "points": 0
+          },
+          {
+            "playerId": "1466",
+            "name": "Travis Kelce",
+            "position": "TE",
+            "team": "KC",
+            "points": 0
+          },
+          {
+            "playerId": "4199",
+            "name": "Aaron Jones",
+            "position": "RB",
+            "team": "MIN",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 8,
@@ -1501,10 +2461,10 @@
       "qualification": "Toilet Bowl",
       "hasBye": false,
       "droppedFromPlayIn": false,
-      "tbWeek15": 92.36,
-      "tbWeek16": null,
+      "tbWeek15": 103.56,
+      "tbWeek16": 0,
       "tbWeek17": null,
-      "tbTotal": 92.36
+      "tbTotal": 103.56
     },
     {
       "rosterId": 4,
@@ -1521,8 +2481,8 @@
       "h2hLosses": 10,
       "pointsFor": 1398.94,
       "weeklyScores": {
-        "15": 87.62,
-        "16": null,
+        "15": 88.72,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -1581,7 +2541,7 @@
             "name": "Josh Downs",
             "position": "WR",
             "team": "IND",
-            "points": 0
+            "points": 1.1
           },
           {
             "playerId": "3163",
@@ -1591,7 +2551,71 @@
             "points": 6.58
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "11562",
+            "name": "Spencer Rattler",
+            "position": "QB",
+            "team": "NO",
+            "points": 0
+          },
+          {
+            "playerId": "11583",
+            "name": "Jonathon Brooks",
+            "position": "RB",
+            "team": "CAR",
+            "points": 0
+          },
+          {
+            "playerId": "11576",
+            "name": "Braelon Allen",
+            "position": "RB",
+            "team": "NYJ",
+            "points": 0
+          },
+          {
+            "playerId": "11625",
+            "name": "Adonai Mitchell",
+            "position": "WR",
+            "team": "NYJ",
+            "points": 0
+          },
+          {
+            "playerId": "13276",
+            "name": "Omar Cooper",
+            "position": "WR",
+            "team": "NYJ",
+            "points": 0
+          },
+          {
+            "playerId": "9756",
+            "name": "Jordan Addison",
+            "position": "WR",
+            "team": "MIN",
+            "points": 0
+          },
+          {
+            "playerId": "13345",
+            "name": "Jonah Coleman",
+            "position": "RB",
+            "team": "DEN",
+            "points": 0
+          },
+          {
+            "playerId": "9500",
+            "name": "Josh Downs",
+            "position": "WR",
+            "team": "IND",
+            "points": 0
+          },
+          {
+            "playerId": "3163",
+            "name": "Jared Goff",
+            "position": "QB",
+            "team": "DET",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 11,
@@ -1599,10 +2623,338 @@
       "qualification": "Toilet Bowl",
       "hasBye": false,
       "droppedFromPlayIn": false,
-      "tbWeek15": 87.62,
-      "tbWeek16": null,
+      "tbWeek15": 88.72,
+      "tbWeek16": 0,
       "tbWeek17": null,
-      "tbTotal": 87.62
+      "tbTotal": 88.72
+    },
+    {
+      "rosterId": 5,
+      "userId": "866057748427730944",
+      "username": "Turnerup29",
+      "ownerName": "Alan Turner",
+      "teamName": "Gandalf the Grey",
+      "avatar": "https://sleepercdn.com/avatars/thumbs/cc8f96bd007c5966992455a16e73a474",
+      "division": 3,
+      "divisionName": "Division 3",
+      "vp": 27,
+      "trueWins": 78,
+      "h2hWins": 6,
+      "h2hLosses": 8,
+      "pointsFor": 1573.84,
+      "weeklyScores": {
+        "15": 107.66,
+        "16": 0,
+        "17": null
+      },
+      "weeklyStarters": {
+        "15": [
+          {
+            "playerId": "11560",
+            "name": "Caleb Williams",
+            "position": "QB",
+            "team": "CHI",
+            "points": 32.04
+          },
+          {
+            "playerId": "8151",
+            "name": "Kenneth Walker",
+            "position": "RB",
+            "team": "KC",
+            "points": 24.3
+          },
+          {
+            "playerId": "8150",
+            "name": "Kyren Williams",
+            "position": "RB",
+            "team": "LAR",
+            "points": 12.4
+          },
+          {
+            "playerId": "5947",
+            "name": "Jakobi Meyers",
+            "position": "WR",
+            "team": "JAX",
+            "points": 0
+          },
+          {
+            "playerId": "13296",
+            "name": "Caleb Douglas",
+            "position": "WR",
+            "team": "MIA",
+            "points": 3.1
+          },
+          {
+            "playerId": "2449",
+            "name": "Stefon Diggs",
+            "position": "WR",
+            "team": "WAS",
+            "points": 9.9
+          },
+          {
+            "playerId": "5844",
+            "name": "T.J. Hockenson",
+            "position": "TE",
+            "team": "MIN",
+            "points": 15.2
+          },
+          {
+            "playerId": "9753",
+            "name": "Zach Charbonnet",
+            "position": "RB",
+            "team": "SEA",
+            "points": 7.2
+          },
+          {
+            "playerId": "12524",
+            "name": "Shedeur Sanders",
+            "position": "QB",
+            "team": "CLE",
+            "points": 3.52
+          }
+        ],
+        "16": [
+          {
+            "playerId": "11560",
+            "name": "Caleb Williams",
+            "position": "QB",
+            "team": "CHI",
+            "points": 0
+          },
+          {
+            "playerId": "8151",
+            "name": "Kenneth Walker",
+            "position": "RB",
+            "team": "KC",
+            "points": 0
+          },
+          {
+            "playerId": "8150",
+            "name": "Kyren Williams",
+            "position": "RB",
+            "team": "LAR",
+            "points": 0
+          },
+          {
+            "playerId": "5947",
+            "name": "Jakobi Meyers",
+            "position": "WR",
+            "team": "JAX",
+            "points": 0
+          },
+          {
+            "playerId": "13296",
+            "name": "Caleb Douglas",
+            "position": "WR",
+            "team": "MIA",
+            "points": 0
+          },
+          {
+            "playerId": "2449",
+            "name": "Stefon Diggs",
+            "position": "WR",
+            "team": "WAS",
+            "points": 0
+          },
+          {
+            "playerId": "5844",
+            "name": "T.J. Hockenson",
+            "position": "TE",
+            "team": "MIN",
+            "points": 0
+          },
+          {
+            "playerId": "9753",
+            "name": "Zach Charbonnet",
+            "position": "RB",
+            "team": "SEA",
+            "points": 0
+          },
+          {
+            "playerId": "12524",
+            "name": "Shedeur Sanders",
+            "position": "QB",
+            "team": "CLE",
+            "points": 0
+          }
+        ],
+        "17": []
+      },
+      "seed": 6,
+      "isDivisionWinner": false,
+      "qualification": "Wild Card",
+      "hasBye": false,
+      "playInRank": 3,
+      "playInStatus": "eliminated",
+      "droppedFromPlayIn": true,
+      "tbWeek15": 88.72,
+      "tbWeek16": 0,
+      "tbWeek17": null,
+      "tbTotal": 88.72
+    },
+    {
+      "rosterId": 11,
+      "userId": "868939835950444544",
+      "username": "tyxd22",
+      "ownerName": "Ty Achtermann",
+      "teamName": "Waddle Tua Victory",
+      "avatar": "https://sleepercdn.com/avatars/thumbs/f0edbf4278f53f9425db175073df6584",
+      "division": 3,
+      "divisionName": "Division 3",
+      "vp": 27,
+      "trueWins": 81,
+      "h2hWins": 6,
+      "h2hLosses": 8,
+      "pointsFor": 1594.2,
+      "weeklyScores": {
+        "15": 77.94,
+        "16": 0,
+        "17": null
+      },
+      "weeklyStarters": {
+        "15": [
+          {
+            "playerId": "4892",
+            "name": "Baker Mayfield",
+            "position": "QB",
+            "team": "TB",
+            "points": 3.88
+          },
+          {
+            "playerId": "6813",
+            "name": "Jonathan Taylor",
+            "position": "RB",
+            "team": "IND",
+            "points": 7.1
+          },
+          {
+            "playerId": "8132",
+            "name": "Tyler Allgeier",
+            "position": "RB",
+            "team": "ARI",
+            "points": 5.9
+          },
+          {
+            "playerId": "7526",
+            "name": "Jaylen Waddle",
+            "position": "WR",
+            "team": "DEN",
+            "points": 8.9
+          },
+          {
+            "playerId": "5872",
+            "name": "Deebo Samuel",
+            "position": "WR",
+            "team": "SF",
+            "points": 7.5
+          },
+          {
+            "playerId": "12514",
+            "name": "Emeka Egbuka",
+            "position": "WR",
+            "team": "TB",
+            "points": 3.1
+          },
+          {
+            "playerId": "9506",
+            "name": "Sean Tucker",
+            "position": "RB",
+            "team": "TB",
+            "points": 21.3
+          },
+          {
+            "playerId": "4217",
+            "name": "George Kittle",
+            "position": "TE",
+            "team": "SF",
+            "points": 13.8
+          },
+          {
+            "playerId": "4046",
+            "name": "Patrick Mahomes",
+            "position": "QB",
+            "team": "KC",
+            "points": 6.46
+          }
+        ],
+        "16": [
+          {
+            "playerId": "4892",
+            "name": "Baker Mayfield",
+            "position": "QB",
+            "team": "TB",
+            "points": 0
+          },
+          {
+            "playerId": "6813",
+            "name": "Jonathan Taylor",
+            "position": "RB",
+            "team": "IND",
+            "points": 0
+          },
+          {
+            "playerId": "8132",
+            "name": "Tyler Allgeier",
+            "position": "RB",
+            "team": "ARI",
+            "points": 0
+          },
+          {
+            "playerId": "7526",
+            "name": "Jaylen Waddle",
+            "position": "WR",
+            "team": "DEN",
+            "points": 0
+          },
+          {
+            "playerId": "5872",
+            "name": "Deebo Samuel",
+            "position": "WR",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "12514",
+            "name": "Emeka Egbuka",
+            "position": "WR",
+            "team": "TB",
+            "points": 0
+          },
+          {
+            "playerId": "9506",
+            "name": "Sean Tucker",
+            "position": "RB",
+            "team": "TB",
+            "points": 0
+          },
+          {
+            "playerId": "4217",
+            "name": "George Kittle",
+            "position": "TE",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "4046",
+            "name": "Patrick Mahomes",
+            "position": "QB",
+            "team": "KC",
+            "points": 0
+          }
+        ],
+        "17": []
+      },
+      "seed": 5,
+      "isDivisionWinner": false,
+      "qualification": "Wild Card",
+      "hasBye": false,
+      "playInRank": 4,
+      "playInStatus": "eliminated",
+      "droppedFromPlayIn": true,
+      "tbWeek15": 88.72,
+      "tbWeek16": 0,
+      "tbWeek17": null,
+      "tbTotal": 88.72
     }
   ],
   "allPlayoffTeamsBySeed": [
@@ -1622,7 +2974,7 @@
       "pointsFor": 1902.36,
       "weeklyScores": {
         "15": 127.92,
-        "16": null,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -1691,7 +3043,71 @@
             "points": 32.54
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "8183",
+            "name": "Brock Purdy",
+            "position": "QB",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "12490",
+            "name": "Bhayshul Tuten",
+            "position": "RB",
+            "team": "JAX",
+            "points": 0
+          },
+          {
+            "playerId": "7588",
+            "name": "Javonte Williams",
+            "position": "RB",
+            "team": "DAL",
+            "points": 0
+          },
+          {
+            "playerId": "8112",
+            "name": "Drake London",
+            "position": "WR",
+            "team": "ATL",
+            "points": 0
+          },
+          {
+            "playerId": "7564",
+            "name": "Ja'Marr Chase",
+            "position": "WR",
+            "team": "CIN",
+            "points": 0
+          },
+          {
+            "playerId": "6786",
+            "name": "CeeDee Lamb",
+            "position": "WR",
+            "team": "DAL",
+            "points": 0
+          },
+          {
+            "playerId": "7547",
+            "name": "Amon-Ra St. Brown",
+            "position": "WR",
+            "team": "DET",
+            "points": 0
+          },
+          {
+            "playerId": "11604",
+            "name": "Brock Bowers",
+            "position": "TE",
+            "team": "LV",
+            "points": 0
+          },
+          {
+            "playerId": "4984",
+            "name": "Josh Allen",
+            "position": "QB",
+            "team": "BUF",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 1,
@@ -1717,7 +3133,7 @@
       "pointsFor": 1894.72,
       "weeklyScores": {
         "15": 161.84,
-        "16": null,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -1786,7 +3202,71 @@
             "points": 30.5
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "3294",
+            "name": "Dak Prescott",
+            "position": "QB",
+            "team": "DAL",
+            "points": 0
+          },
+          {
+            "playerId": "8138",
+            "name": "James Cook",
+            "position": "RB",
+            "team": "BUF",
+            "points": 0
+          },
+          {
+            "playerId": "9509",
+            "name": "Bijan Robinson",
+            "position": "RB",
+            "team": "ATL",
+            "points": 0
+          },
+          {
+            "playerId": "9488",
+            "name": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "team": "SEA",
+            "points": 0
+          },
+          {
+            "playerId": "4983",
+            "name": "DJ Moore",
+            "position": "WR",
+            "team": "BUF",
+            "points": 0
+          },
+          {
+            "playerId": "11632",
+            "name": "Malik Nabers",
+            "position": "WR",
+            "team": "NYG",
+            "points": 0
+          },
+          {
+            "playerId": "5967",
+            "name": "Tony Pollard",
+            "position": "RB",
+            "team": "TEN",
+            "points": 0
+          },
+          {
+            "playerId": "10859",
+            "name": "Sam LaPorta",
+            "position": "TE",
+            "team": "DET",
+            "points": 0
+          },
+          {
+            "playerId": "9228",
+            "name": "Bryce Young",
+            "position": "QB",
+            "team": "CAR",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 2,
@@ -1812,7 +3292,7 @@
       "pointsFor": 1834.5,
       "weeklyScores": {
         "15": 113.38,
-        "16": null,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -1881,7 +3361,71 @@
             "points": 15.4
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "6770",
+            "name": "Joe Burrow",
+            "position": "QB",
+            "team": "CIN",
+            "points": 0
+          },
+          {
+            "playerId": "9221",
+            "name": "Jahmyr Gibbs",
+            "position": "RB",
+            "team": "DET",
+            "points": 0
+          },
+          {
+            "playerId": "7611",
+            "name": "Rhamondre Stevenson",
+            "position": "RB",
+            "team": "NE",
+            "points": 0
+          },
+          {
+            "playerId": "6801",
+            "name": "Tee Higgins",
+            "position": "WR",
+            "team": "CIN",
+            "points": 0
+          },
+          {
+            "playerId": "6794",
+            "name": "Justin Jefferson",
+            "position": "WR",
+            "team": "MIN",
+            "points": 0
+          },
+          {
+            "playerId": "0",
+            "name": "Empty Slot",
+            "position": "-",
+            "team": "-",
+            "points": 0
+          },
+          {
+            "playerId": "8148",
+            "name": "Jameson Williams",
+            "position": "WR",
+            "team": "DET",
+            "points": 0
+          },
+          {
+            "playerId": "8131",
+            "name": "Isaiah Likely",
+            "position": "TE",
+            "team": "NYG",
+            "points": 0
+          },
+          {
+            "playerId": "9229",
+            "name": "Anthony Richardson",
+            "position": "QB",
+            "team": "IND",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 3,
@@ -1889,7 +3433,7 @@
       "qualification": "Wild Card",
       "hasBye": false,
       "playInRank": 2,
-      "playInStatus": "advancing"
+      "playInStatus": "advanced"
     },
     {
       "rosterId": 2,
@@ -1907,7 +3451,7 @@
       "pointsFor": 1569.14,
       "weeklyScores": {
         "15": 123.84,
-        "16": null,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -1976,7 +3520,71 @@
             "points": 12.34
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "9758",
+            "name": "C.J. Stroud",
+            "position": "QB",
+            "team": "HOU",
+            "points": 0
+          },
+          {
+            "playerId": "4034",
+            "name": "Christian McCaffrey",
+            "position": "RB",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "11586",
+            "name": "Blake Corum",
+            "position": "RB",
+            "team": "LAR",
+            "points": 0
+          },
+          {
+            "playerId": "7569",
+            "name": "Nico Collins",
+            "position": "WR",
+            "team": "HOU",
+            "points": 0
+          },
+          {
+            "playerId": "12519",
+            "name": "Luther Burden",
+            "position": "WR",
+            "team": "CHI",
+            "points": 0
+          },
+          {
+            "playerId": "8167",
+            "name": "Christian Watson",
+            "position": "WR",
+            "team": "GB",
+            "points": 0
+          },
+          {
+            "playerId": "9997",
+            "name": "Zay Flowers",
+            "position": "WR",
+            "team": "BAL",
+            "points": 0
+          },
+          {
+            "playerId": "13414",
+            "name": "Kaelon Black",
+            "position": "RB",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "1373",
+            "name": "Geno Smith",
+            "position": "QB",
+            "team": "NYJ",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 4,
@@ -1984,7 +3592,7 @@
       "qualification": "Div 3 Champ",
       "hasBye": false,
       "playInRank": 1,
-      "playInStatus": "advancing"
+      "playInStatus": "advanced"
     },
     {
       "rosterId": 11,
@@ -2001,8 +3609,8 @@
       "h2hLosses": 8,
       "pointsFor": 1594.2,
       "weeklyScores": {
-        "15": 71.48,
-        "16": null,
+        "15": 77.94,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -2068,10 +3676,74 @@
             "name": "Patrick Mahomes",
             "position": "QB",
             "team": "KC",
+            "points": 6.46
+          }
+        ],
+        "16": [
+          {
+            "playerId": "4892",
+            "name": "Baker Mayfield",
+            "position": "QB",
+            "team": "TB",
+            "points": 0
+          },
+          {
+            "playerId": "6813",
+            "name": "Jonathan Taylor",
+            "position": "RB",
+            "team": "IND",
+            "points": 0
+          },
+          {
+            "playerId": "8132",
+            "name": "Tyler Allgeier",
+            "position": "RB",
+            "team": "ARI",
+            "points": 0
+          },
+          {
+            "playerId": "7526",
+            "name": "Jaylen Waddle",
+            "position": "WR",
+            "team": "DEN",
+            "points": 0
+          },
+          {
+            "playerId": "5872",
+            "name": "Deebo Samuel",
+            "position": "WR",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "12514",
+            "name": "Emeka Egbuka",
+            "position": "WR",
+            "team": "TB",
+            "points": 0
+          },
+          {
+            "playerId": "9506",
+            "name": "Sean Tucker",
+            "position": "RB",
+            "team": "TB",
+            "points": 0
+          },
+          {
+            "playerId": "4217",
+            "name": "George Kittle",
+            "position": "TE",
+            "team": "SF",
+            "points": 0
+          },
+          {
+            "playerId": "4046",
+            "name": "Patrick Mahomes",
+            "position": "QB",
+            "team": "KC",
             "points": 0
           }
         ],
-        "16": [],
         "17": []
       },
       "seed": 5,
@@ -2079,14 +3751,14 @@
       "qualification": "Wild Card",
       "hasBye": false,
       "playInRank": 4,
-      "playInStatus": "trailing"
+      "playInStatus": "eliminated"
     },
     {
       "rosterId": 5,
       "userId": "866057748427730944",
       "username": "Turnerup29",
       "ownerName": "Alan Turner",
-      "teamName": "Gandalf the White",
+      "teamName": "Gandalf the Grey",
       "avatar": "https://sleepercdn.com/avatars/thumbs/cc8f96bd007c5966992455a16e73a474",
       "division": 3,
       "divisionName": "Division 3",
@@ -2096,8 +3768,8 @@
       "h2hLosses": 8,
       "pointsFor": 1573.84,
       "weeklyScores": {
-        "15": 83.36,
-        "16": null,
+        "15": 107.66,
+        "16": 0,
         "17": null
       },
       "weeklyStarters": {
@@ -2114,7 +3786,7 @@
             "name": "Kenneth Walker",
             "position": "RB",
             "team": "KC",
-            "points": 0
+            "points": 24.3
           },
           {
             "playerId": "8150",
@@ -2166,7 +3838,71 @@
             "points": 3.52
           }
         ],
-        "16": [],
+        "16": [
+          {
+            "playerId": "11560",
+            "name": "Caleb Williams",
+            "position": "QB",
+            "team": "CHI",
+            "points": 0
+          },
+          {
+            "playerId": "8151",
+            "name": "Kenneth Walker",
+            "position": "RB",
+            "team": "KC",
+            "points": 0
+          },
+          {
+            "playerId": "8150",
+            "name": "Kyren Williams",
+            "position": "RB",
+            "team": "LAR",
+            "points": 0
+          },
+          {
+            "playerId": "5947",
+            "name": "Jakobi Meyers",
+            "position": "WR",
+            "team": "JAX",
+            "points": 0
+          },
+          {
+            "playerId": "13296",
+            "name": "Caleb Douglas",
+            "position": "WR",
+            "team": "MIA",
+            "points": 0
+          },
+          {
+            "playerId": "2449",
+            "name": "Stefon Diggs",
+            "position": "WR",
+            "team": "WAS",
+            "points": 0
+          },
+          {
+            "playerId": "5844",
+            "name": "T.J. Hockenson",
+            "position": "TE",
+            "team": "MIN",
+            "points": 0
+          },
+          {
+            "playerId": "9753",
+            "name": "Zach Charbonnet",
+            "position": "RB",
+            "team": "SEA",
+            "points": 0
+          },
+          {
+            "playerId": "12524",
+            "name": "Shedeur Sanders",
+            "position": "QB",
+            "team": "CLE",
+            "points": 0
+          }
+        ],
         "17": []
       },
       "seed": 6,
@@ -2174,7 +3910,7 @@
       "qualification": "Wild Card",
       "hasBye": false,
       "playInRank": 3,
-      "playInStatus": "trailing"
+      "playInStatus": "eliminated"
     }
   ]
 }
